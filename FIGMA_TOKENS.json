@@ -1,0 +1,41 @@
+{
+  "barsan": {
+    "color": {
+      "canvas": {"value": "#F6F5F2", "type": "color"},
+      "surface": {"value": "#FFFFFF", "type": "color"},
+      "surfaceSoft": {"value": "#FBFAF8", "type": "color"},
+      "ink": {"value": "#17191E", "type": "color"},
+      "text": {"value": "#20232A", "type": "color"},
+      "muted": {"value": "#707681", "type": "color"},
+      "stroke": {"value": "#E8E5DF", "type": "color"},
+      "brand": {"value": "#F47921", "type": "color"},
+      "brandStrong": {"value": "#D85D08", "type": "color"},
+      "brandSoft": {"value": "#FFF0E5", "type": "color"},
+      "ai": {"value": "#6E56CF", "type": "color"},
+      "aiSoft": {"value": "#F1EDFF", "type": "color"},
+      "success": {"value": "#16835F", "type": "color"},
+      "warning": {"value": "#B96B12", "type": "color"},
+      "danger": {"value": "#BD3F51", "type": "color"}
+    },
+    "radius": {
+      "sm": {"value": "12px", "type": "borderRadius"},
+      "md": {"value": "18px", "type": "borderRadius"},
+      "lg": {"value": "26px", "type": "borderRadius"}
+    },
+    "space": {
+      "1": {"value": "4px", "type": "spacing"},
+      "2": {"value": "8px", "type": "spacing"},
+      "3": {"value": "12px", "type": "spacing"},
+      "4": {"value": "16px", "type": "spacing"},
+      "5": {"value": "22px", "type": "spacing"},
+      "6": {"value": "30px", "type": "spacing"}
+    },
+    "font": {
+      "family": {"value": "Vazirmatn", "type": "fontFamilies"},
+      "body": {"value": "14px", "type": "fontSizes"},
+      "title": {"value": "25px", "type": "fontSizes"}
+    }
+  },
+  "$themes": [],
+  "$metadata": {"release": "R25", "tokenSetOrder": ["barsan"]}
+}

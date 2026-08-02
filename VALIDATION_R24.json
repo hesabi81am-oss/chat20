@@ -1,0 +1,33 @@
+{
+  "release": "R24_RESUMABLE_UPLOAD_GOOGLE_DOCS_FAST_VOICE",
+  "version": "24.0.0",
+  "test_count": 53,
+  "pytest": "passed",
+  "python_compile_werror": "passed",
+  "frontend_validation": {
+    "status": "passed",
+    "javascript_blocks": 2
+  },
+  "live_server": {
+    "healthz_status_code": 200,
+    "readyz_status_code": 200,
+    "database": true,
+    "storage": true
+  },
+  "validated_features": [
+    "resumable sequential chunk upload with retry, duplicate-chunk protection and persistent session metadata",
+    "streaming compatibility upload without reading the full request into memory",
+    "direct PDF processing from file path to reduce RAM usage for heavy PDFs",
+    "Google Docs URL validation and public DOCX import route",
+    "new chat controls for authenticated and guest chat",
+    "batched hybrid retrieval and FTS-first training/FAQ search",
+    "MediaRecorder voice capture and adjacent repetition cleanup",
+    "GapGPT/Gemini failover, PDF vision, deterministic math, source verification and backups retained"
+  ],
+  "not_live_tested": [
+    "real Google Docs download",
+    "external AI, vision and transcription provider requests",
+    "Docker daemon build",
+    "local Ruff/Bandit executables were unavailable; Docker quality stage still runs both and blocks high-severity findings"
+  ]
+}

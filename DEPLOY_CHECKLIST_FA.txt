@@ -1,0 +1,19 @@
+چک‌لیست انتشار BARSAN R24
+
+[ ] تمام فایل‌های ZIP در ریشه GitHub قرار گرفته‌اند.
+[ ] فایل Variables خصوصی فقط در Railway Raw Editor ثبت شده است.
+[ ] MAX_UPLOAD_MB=500 و UPLOAD_CHUNK_MB=8 است.
+[ ] PDF_VISION_ENABLED=true است.
+[ ] حداقل یک AI_VISION_MODEL_n تنظیم شده است.
+[ ] حداقل یک AI_TRANSCRIPTION_MODEL_n برای فایل صوتی تنظیم شده است.
+[ ] فقط یک Railway Replica فعال است.
+[ ] Build شامل BARSAN_R24_QUALITY_GATE_OK است.
+[ ] Build شامل BARSAN_R24_RESUMABLE_UPLOAD_GOOGLE_DOCS_FAST_VOICE_BUILD است.
+[ ] /healthz پاسخ 200 می‌دهد.
+[ ] /readyz پاسخ 200 می‌دهد.
+[ ] منابع قدیمی با «بازسازی همه منابع» مجدداً ایندکس شده‌اند.
+[ ] یک فایل سنگین با قطع و ادامه آپلود آزمایش شده است.
+[ ] یک لینک Google Docs عمومی آزمایش شده است.
+[ ] یک PDF دارای تصویر آزمایش شده و وضعیت پردازش به 100٪ رسیده است.
+[ ] میکروفن و بارگذاری ویس در بخش FAQ و آموزش آزمایش شده است.
+[ ] یک محاسبه مانند ۲۰۰۰-۳۰۰ آزمایش شده است.

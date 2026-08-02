@@ -1,0 +1,37 @@
+{
+  "release": "BARSAN_PRO_FASTPATH_MULTI_PROVIDER",
+  "compatible_base": "R24_RESUMABLE_UPLOAD_GOOGLE_DOCS_FAST_VOICE",
+  "version": "24.0.0-pro",
+  "test_count": 56,
+  "pytest": "passed",
+  "python_compile_werror": "passed",
+  "ruff": "passed",
+  "bandit_high_severity": 0,
+  "frontend_validation": {
+    "status": "passed",
+    "javascript_blocks": 2
+  },
+  "fastpath_benchmark_windows_local": {
+    "faq_l1_median_ms": 1.2026,
+    "faq_l1_p95_ms": 1.5407,
+    "answer_l1_median_ms": 8.8468,
+    "answer_l1_p95_ms": 12.4984,
+    "math_median_ms": 0.0335,
+    "math_p95_ms": 0.0428
+  },
+  "validated_features": [
+    "zero-token deterministic training parser",
+    "FAQ FTS candidate index and L1 cache",
+    "approved-answer L1/L2 cache with trigger-based knowledge revision",
+    "Persian and Arabic digit Decimal math including percentage operations",
+    "OpenAI-compatible, Azure, Anthropic, Gemini and generic JSON provider adapters",
+    "provider failover compatibility",
+    "responsive RTL professional design system",
+    "cross-platform backup and restore temporary paths"
+  ],
+  "not_live_tested": [
+    "external provider requests with real credentials",
+    "Docker daemon build",
+    "Figma canvas export because no callable Figma connection was available in the session"
+  ]
+}

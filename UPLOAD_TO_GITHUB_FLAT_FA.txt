@@ -1,0 +1,28 @@
+BARSAN R24 — فایل‌های لازم برای GitHub و Railway
+
+تمام فایل‌های داخل ZIP را مستقیماً در ریشهٔ Repository آپلود کنید.
+ساختار صحیح باید این‌گونه باشد:
+
+main.py
+ui_templates.py
+barsan_core_flat.py
+Dockerfile
+entrypoint.sh
+requirements.lock.txt
+railway.toml
+.dockerignore
+
+نکات مهم:
+
+1. هیچ‌کدام از فایل‌های بالا نباید داخل یک پوشهٔ اضافی باشند.
+2. پوشهٔ barsan_core دیگر لازم نیست.
+3. فایل Variables حاوی کلید API را داخل GitHub آپلود نکنید.
+4. در Railway یک Volume با Mount Path برابر /data بسازید.
+5. اگر Start Command قدیمی ثبت شده، آن را پاک کنید.
+6. پس از Deploy باید پیام زیر نمایش داده شود:
+   BARSAN_START: uvicorn main:app
+
+خطای قبلی:
+COPY barsan_core /app/barsan_core — /barsan_core not found
+
+در این نسخه این دستور کاملاً حذف شده است.

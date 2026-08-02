@@ -1,0 +1,33 @@
+{
+  "release": "R25_LUXE_UI_TRAINING_15000",
+  "validated_at": "2026-08-03",
+  "checks": {
+    "training_max_chars": 15000,
+    "previous_training_max_chars": 6000,
+    "increase_multiplier": 2.5,
+    "python_compile_werror": "passed",
+    "frontend_javascript": {
+      "status": "passed",
+      "scripts": 2
+    },
+    "pytest": {
+      "status": "passed",
+      "tests": 63
+    },
+    "ruff": "passed",
+    "bandit_high_severity": "passed"
+  },
+  "design": {
+    "brand_reference": "Barsan 4818",
+    "primary_color": "#F47921",
+    "rtl": true,
+    "responsive": true,
+    "reduced_motion": true
+  },
+  "deployment": {
+    "platform": "Railway",
+    "healthcheck_path": "/healthz",
+    "variables_file_is_separate": true
+  },
+  "figma_note": "Figma MCP Starter limit prevented further editing; the user approved direct code implementation."
+}

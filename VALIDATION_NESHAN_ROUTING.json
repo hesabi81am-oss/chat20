@@ -1,0 +1,61 @@
+{
+  "release": "R24_NESHAN_ROUTING_MATH_FAST",
+  "validated_at": "2026-08-03",
+  "python": "3.12.13",
+  "checks": {
+    "py_compile_werror": "passed",
+    "ruff": "passed",
+    "frontend_javascript": "passed",
+    "pytest": {
+      "status": "passed",
+      "tests": 61
+    },
+    "bandit_high_severity": "passed",
+    "neshan_geocoding_plus_live": {
+      "status": "passed",
+      "http_status": 200,
+      "result_count": 5,
+      "sample_top_latitude": 35.631051,
+      "sample_top_longitude": 51.222750,
+      "unmatched_term": ""
+    },
+    "neshan_search_v3_key_scope": {
+      "http_status": 485,
+      "enabled_for_supplied_key": false,
+      "search_enrichment_disabled_to_avoid_latency": true
+    },
+    "persistent_location_cache": {
+      "status": "passed",
+      "second_request_provider_calls": 0,
+      "second_request_cached": true,
+      "ai_tokens_on_cache_hit": 0
+    },
+    "learned_math_template": {
+      "status": "passed",
+      "sample_formula": "{تعداد روز} * {نرخ روزانه}",
+      "reused_with_new_numbers": true,
+      "deterministic_decimal": true,
+      "ai_tokens": 0
+    },
+    "flat_railway_startup": {
+      "status": "passed",
+      "loaded_core": "barsan_core_flat",
+      "healthz_http": 200,
+      "readyz_http": 200,
+      "admin_login_http": 200,
+      "routing_http": 200
+    },
+    "variables_file": {
+      "defined": 246,
+      "malformed_lines": 0,
+      "duplicate_names": 0,
+      "neshan_key_configured": true,
+      "gemini_key_configured": true
+    },
+    "archive_integrity": "passed"
+  },
+  "not_executed": [
+    "Docker daemon image build was unavailable in the local Windows environment",
+    "Neshan Search v3 cannot be tested successfully until that service is enabled for the supplied key"
+  ]
+}

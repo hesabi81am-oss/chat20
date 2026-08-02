@@ -1,0 +1,52 @@
+{
+  "release": "R24_RAILWAY_SAFE_24_0_1",
+  "validated_at": "2026-08-02",
+  "python": "3.12.13",
+  "checks": {
+    "py_compile_werror": "passed",
+    "pytest": {
+      "status": "passed",
+      "tests": 57
+    },
+    "frontend_javascript": "passed",
+    "ruff": "passed",
+    "bandit_high_severity": "passed",
+    "startup_with_supplied_railway_variables": {
+      "status": "passed",
+      "healthz_http": 200,
+      "readyz_http": 200,
+      "configuration_warnings": 0
+    },
+    "flat_deployment_without_barsan_core_directory": {
+      "status": "passed",
+      "healthz_http": 200,
+      "readyz_http": 200,
+      "admin_login_http": 200,
+      "loaded_module": "barsan_core_flat"
+    },
+    "existing_volume_admin_password_reset": {
+      "status": "passed",
+      "password_hash_updated": true,
+      "login_lockout_cleared": true
+    },
+    "malformed_environment_fallback": {
+      "status": "passed",
+      "invalid_integer_fell_back": true,
+      "invalid_provider_json_fell_back": true
+    },
+    "variables_file": {
+      "defined": 232,
+      "malformed_lines": 0,
+      "duplicate_names": 0,
+      "invalid_json_values": 0,
+      "railway_data_paths_valid": true,
+      "admin_password_railway_safe": true,
+      "gemini_key_configured": true
+    },
+    "archive_integrity": "passed (all entries decompressed and required files verified)"
+  },
+  "not_executed": [
+    "Docker daemon image build was unavailable in the local Windows environment",
+    "Real external AI provider calls were intentionally not made"
+  ]
+}
